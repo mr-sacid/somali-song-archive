@@ -193,6 +193,14 @@ english: |
   Accept this flower from me
 ---
 
+### The story behind the song
+
+This song is the second half of a story that begins with [*Kaska Cad*](../kaska-cad/), by the same poet and singer.
+
+As the story is told, a young man proposed to a girl, and she thought he was joking. When he understood this, he left the country and cut off all contact with her. Only then did she find how much she loved him. She went to the poet Barre Maxamed Fiidoow, and he wrote *Kaska Cad* for her: her apology. She sent it to the young man, and he forgave her.
+
+Before he came home she went back to the poet, told him her dream had come true, and asked for a song to welcome him back. He wrote her this one. Read with the story, the wound in its opening verses is the time they spent apart, and the proposal at its end, *aan aqal galnee*, let us marry, is her answer to the one she once laughed off.
+
 ### What the song says
 
 A woman speaks to the man she loves. The words are by a man, the poet Barre Maxamed Fiidoow, written for a woman's voice. She begins with the wound he has left in her, moves through praise and prayer for him, and ends with a proposal: let us marry. The song is a declaration and an offer in one, and it is framed by a flower. In the first stanza she waits for him with flowers and love; in the last line she asks him to accept one from her.
