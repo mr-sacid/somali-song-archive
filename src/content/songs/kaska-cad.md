@@ -15,7 +15,7 @@ glossary:
   - word: kab
     forms: [Kaboo]
     say: kab
-    meaning: To sip, as one sips water or tea. In this line karin is a gap or passage. She thought she could take a sip of love and pass on through.
+    meaning: To sip, as one sips water or tea. She meant to take only a tiny sip of love.
   - word: xallad
     forms: [Xalladka]
     say: xal-lad, the x a strong breathy h
@@ -175,8 +175,8 @@ somali: |
   Kayd baan isaga u ahay
   Keyd meel u yaal
 english: |
-  I thought love a little thing,
-  A sip, and I would pass it by.
+  A tiny sip of love, I thought,
+  Was all that I would take.
   Was it not I it carried off?
 
   The charm of all our talk
@@ -250,7 +250,7 @@ In the second half she stops arguing with herself. She weighs it alone and decid
 
 ### A sip of love
 
-The song opens with a small measure. She thought love was *kisyar*, a tiny thing: she would take a sip of it, *kab*, the way one sips water or tea, and pass on through.
+The song opens with a small measure. She meant to take only a tiny sip of love, *kisyar*, the way one sips water or tea, *kab*.
 
 Later the measure has grown. When she stumbled upon love, *kortagay*, she took a big sackful of it, *kish weyn*. Then comes the last turn: *kugurayee*, she has run dry. What she took so much of is now gone, because he is gone.
 
